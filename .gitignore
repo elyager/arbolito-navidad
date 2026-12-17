@@ -1,0 +1,10 @@
+node_modules
+dist
+.certs
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+.DS_Store
